@@ -11,4 +11,4 @@ python -m pip install pygame
 python code
 ```
 
-The [source](code) implements Snake despite the repository name. [Play the terminal Hangman project here](https://github.com/vaishnavikm12/hangman-game-).
+[View the Snake source](code) · [Play the terminal Hangman project](https://github.com/vaishnavikm12/python-hangman).
